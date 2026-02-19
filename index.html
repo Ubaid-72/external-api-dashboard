@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Internship Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Smart Internship Assistant</h1>
+    <p>External API Integration</p>
+  </header>
+
+  <main class="container">
+
+    <!-- GitHub Search -->
+    <section class="card">
+      <h2>GitHub Profile Search</h2>
+      <input type="text" id="username" placeholder="Enter GitHub username">
+      <button onclick="getGitHubProfile()">Search</button>
+
+      <div id="profile"></div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="card">
+      <h2>Daily Motivation</h2>
+      <button onclick="getQuote()">Get Motivation</button>
+      <p id="quote"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    Developed by <strong>Ubaidulla</strong> | Cognifyz Internship
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
